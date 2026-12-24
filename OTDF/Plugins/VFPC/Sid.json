@@ -246,11 +246,12 @@
          "KUPRO": [
             {
                "direction": "ODD",
-               "max_fl": 270,
+               "max_fl": 210,
                "destinations": [
                   "OMAA",
                   "OMAD",
-                  "OMAL"
+                  "OMAL",
+                  "OMAM"
 
                ],
                "airways": [
@@ -816,11 +817,12 @@
          "KUPRO": [
             {
                "direction": "ODD",
-               "max_fl": 270,
+               "max_fl": 210,
                "destinations": [
                   "OMAA",
                   "OMAD",
-                  "OMAL"
+                  "OMAL",
+                  "OMAM"
 
                ],
                "airways": [
