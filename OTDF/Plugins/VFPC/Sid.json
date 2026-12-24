@@ -518,6 +518,7 @@
               "direction": "EVEN",
               "destinations": [
                     "OEJN",
+                    "OERK",
                     "OEMA"
                  ],
                  "airways": [
@@ -555,6 +556,7 @@
                  "direction": "EVEN",
                  "destinations": [
                     "OEJN",
+                    "OERK",
                     "OEMA"
                  ],
                  "airways": [
