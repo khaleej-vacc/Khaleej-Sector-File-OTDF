@@ -8,7 +8,7 @@ ATIS2:"Doha Control"
 ATIS3:Give us feedback! - vats.im/khatcfdb
 ATIS4:Welcome to Qatar | Visit khaleejvacc.net
 PROFILE:OTDF_S_CTR:400:6
-ATIS2:"Doha Control"
+ATIS2:"Doha Control" - DCL [OTDS]
 ATIS3:Give us feedback! - vats.im/khatcfdb
 ATIS4:Welcome to Qatar | Visit khaleejvacc.net
 PROFILE:DOH_R1_APP:150:5
@@ -20,7 +20,7 @@ ATIS2:"Doha Radar"
 ATIS3:Give us feedback! - vats.im/khatcfdb
 ATIS4:Welcome to Qatar | Visit khaleejvacc.net
 PROFILE:DOH_A1_APP:150:5
-ATIS2:"Doha Approach"
+ATIS2:"Doha Approach" - DCL [DOHA]
 ATIS3:Give us feedback! - vats.im/khatcfdb
 ATIS4:Welcome to Qatar | Visit khaleejvacc.net
 PROFILE:DOH_A2_APP:150:5
