@@ -91,13 +91,13 @@ Malrt_Misap=MAPP
 Malrt_Inbound_EST=EST
 Malrt_Irregular=IRR
 
-Airspace_C_Flag=OM
+Airspace_C_Flag=OTHH,OTBD,OTBH
 Airspace_No_DUPE_Codes=7000,2000,2200,1200
-Airspace_SIGMET_Areas=OMAE
-Airspace_NOTAM_Add=OMAE
+Airspace_SIGMET_Areas=OTDF
+Airspace_NOTAM_Add=OTDF
 Airspace_ASSR_Type=2
 Airspace_ASSR_AutoAssign_Type=1
-Airspace_AOR_Airports=OM
+Airspace_AOR_Airports=OT
 
 System_TrueColorMode=1
 System_UseReportedGS=0

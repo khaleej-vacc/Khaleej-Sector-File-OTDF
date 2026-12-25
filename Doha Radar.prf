@@ -47,7 +47,7 @@ Sounds	Sound4	\OTDF\Sounds\private_message.wav
 Sounds	Sound5	\OTDF\Sounds\atc_message.wav
 Sounds	Sound6	\OTDF\Sounds\broadcast_message.wav
 Sounds	Sound7	\OTDF\Sounds\landline_request.wav
-Sounds	Sound8	\OTDF\Sounds\supervisorcall.wav
+Sounds	Sound8	\OTDF\Sounds\supervisor_message.wav
 Sounds	Sound9	\OTDF\Sounds\connected.wav
 Sounds	Sound10	\OTDF\Sounds\disconnected.wav
 Sounds	Sound11	\OTDF\Sounds\ongoing_request.wav
